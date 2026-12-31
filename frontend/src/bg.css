@@ -1,0 +1,15 @@
+/* Each page: a light layer (keeps text readable), your photo, then a fallback colour */
+.page-bg { min-height: calc(100vh - 70px); background-size: cover; background-position: center; background-attachment: fixed; }
+.page-bg { --fade: linear-gradient(#f3f2fb40, #f3f2fb40); }
+.bg-home    { background-image: var(--fade), url("/images/home.jpg"),    linear-gradient(135deg, #6572e6, #d9d4ff); }
+.bg-events  { background-image: var(--fade), url("/images/events.jpg"),  linear-gradient(135deg, #fff0c2, #ffd0de); }
+.bg-about   { background-image: var(--fade), url("/images/about.jpg"),   linear-gradient(135deg, #cdeffd, #e3d9ff); }
+.bg-contact { background-image: var(--fade), url("/images/contact.jpg"), linear-gradient(135deg, #d5f5e3, #cfe2ff); }
+.bg-login   { background-image: var(--fade), url("/images/login.jpg"),   linear-gradient(135deg, #e3d9ff, #ffd9e8); }
+.bg-default { background-image: var(--fade), url("/images/default.jpg"), linear-gradient(135deg, #e8eaff, #fdf0d5); }
+.contact { max-width: 720px; margin: auto; }
+.contact form:not(.filters) { max-width: none; }
+.wrap > h1, .wrap > h2, .wrap > p,
+.contact > h1, .contact > p {
+  color: #ffffff !important;
+}
